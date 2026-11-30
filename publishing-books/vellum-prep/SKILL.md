@@ -1,5 +1,7 @@
 # Vellum Prep
 
+> **Update (Nov 2026):** I've since moved outside of Vellum into a fully agentic publishing pipeline (CSS + Paged.js + headless Chrome interiors, native IDML export, full cover wraps, and automated print gates). See the current toolkit at [book-studio](https://github.com/cdeistopened/book-studio).
+
 Convert markdown manuscripts to Vellum-ready Word documents.
 
 ## When to Use
@@ -69,7 +71,7 @@ Edit the script to customize:
 
 ## Handling Complex Manuscripts
 
-For manuscripts with special requirements (Notion exports, external images, nested chapters), create a **book-specific preprocessing script**. See `Personal/Guide Abrege/prep_guide_abrege.py` for an example that handles:
+For manuscripts with special requirements (Notion exports, external images, nested chapters), create a **book-specific preprocessing script**. See [`prep_guide_abrege.py`](./prep_guide_abrege.py) in this directory for a worked example that handles:
 
 ### Notion Export Issues
 - **Missing image folders**: Notion exports reference `FolderName/image.png` but don't always include the folder
@@ -125,3 +127,4 @@ When manuscripts come from chunked OCR (e.g., Gemini vision processing PDFs in 1
 
 - `SKILL.md` - This file
 - `vellum_prep.py` - Main conversion script (OCR cleanup focus)
+- `prep_guide_abrege.py` - Worked example of a book-specific preprocessing script (Substack/Notion image remapping, nested chapter heading cleanup, bold-label promotion, multi-line table conversion)
